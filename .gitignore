@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+# demo output and any model files stay local
+*.archimate
+exports/
+demo.archimate
+
+Thumbs.db
+.DS_Store
